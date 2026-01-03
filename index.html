@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="index.js"></script>
+    <title>Store</title>
+</head>
+
+<body class="bg-black overflow-y-hidden w-full min-h-screen">
+    <div id="container" class="flex justify-center mt-[2rem] gap-2 mt-[2rem]">
+        <div class="text-white border-2 border-red-500 w-1/4 p-2 h-[40rem] overflow-auto rounded" id="foodlist">
+            <h1>รายการอาหาร</h1>
+        </div>
+        <div class="text-white border-2 border-red-500 w-1/4 p-2 rounded">
+            <h1>ตะกร้าสินค้า</h1>
+            <div id="cart" class="w-full h-[19rem] border-2 border-red-500 overflow-auto mb-4 p-2">
+
+            </div>
+            <div class="flex flex-col gap-2 h-[17rem]">
+                <div class="border-2 border-white"></div>
+                <div class="grid grid-cols-2">
+                    <div class="flex flex-col">
+                        <span>จำนวนรายการ :</span>
+                        <span>จำนวนสินค้า :</span>
+                    </div>
+                    <div class="flex flex-col items-end" id="amount">
+                    </div>
+                </div>
+                <div class="border-2 border-white"></div>
+                <div class="grid grid-cols-2">
+                    <div class="flex flex-col">
+                        <span>ยอดรวมย่อย :</span>
+                        <span>รวมทั้งหมด :</span>
+                    </div>
+                    <div class="flex flex-col items-end" id="total-price">
+                    </div>
+                </div>
+                <button class="bg-green-600 hover:bg-green-700 rounded-lg h-[4rem] font-bold transition">
+                    ชำระเงิน
+                </button>
+                <button class="bg-gray-600 hover:bg-gray-700 rounded-lg h-[4rem] transition" onclick="clearCart()">
+                    ล้างตะกร้า
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

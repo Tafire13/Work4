@@ -1,0 +1,24 @@
+#foodlist::-webkit-scrollbar {
+    width: 4px;
+}
+
+#foodlist::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#foodlist::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+#cart::-webkit-scrollbar {
+    width: 4px;
+}
+
+#cart::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#cart::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
